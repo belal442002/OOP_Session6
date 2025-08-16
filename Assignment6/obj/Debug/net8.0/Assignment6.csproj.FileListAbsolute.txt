@@ -1,0 +1,14 @@
+E:\materials\Route\OOP\D06\OOP\Assignment6\bin\Debug\net8.0\Assignment6.exe
+E:\materials\Route\OOP\D06\OOP\Assignment6\bin\Debug\net8.0\Assignment6.deps.json
+E:\materials\Route\OOP\D06\OOP\Assignment6\bin\Debug\net8.0\Assignment6.runtimeconfig.json
+E:\materials\Route\OOP\D06\OOP\Assignment6\bin\Debug\net8.0\Assignment6.dll
+E:\materials\Route\OOP\D06\OOP\Assignment6\bin\Debug\net8.0\Assignment6.pdb
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.GeneratedMSBuildEditorConfig.editorconfig
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.AssemblyInfoInputs.cache
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.AssemblyInfo.cs
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.csproj.CoreCompileInputs.cache
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.dll
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\refint\Assignment6.dll
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.pdb
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\Assignment6.genruntimeconfig.cache
+E:\materials\Route\OOP\D06\OOP\Assignment6\obj\Debug\net8.0\ref\Assignment6.dll

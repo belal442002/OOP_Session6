@@ -1,0 +1,16 @@
+implement IComparable<T> (or the non-generic IComparable), 
+the built-in .Sort() method for List<T> will use your implementation automatically.
+List<T>.Sort() internally checks if T implements IComparable<T> or IComparable.
+If it does, it calls the CompareTo method to determine the ordering.
+In our example, CompareTo compares the Age property of two students.
+Result of CompareTo:
+< 0 → Current object comes before other.
+0 → They are equal in ordering.
+> 0 → Current object comes after other.
+
+Implement IComparable<T> → Defines the default sort order for your class (used by Sort() without arguments).
+Implement IComparer<T> → Lets you define alternative sorting rules that you can explicitly pass to Sort(IComparer<T>).
+
+IComparable (non-generic) works with object → less type-safe, requires casting.
+IComparable<T> (generic) works with the actual type → type-safe and faster (no boxing/unboxing or runtime casting).
+
